@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marea Gourmet | Catering de Autor y Banquetes para Eventos Exclusivos</title>
+  <meta name="description" content="Alta cocina y catering de autor para bodas y eventos corporativos de gran escala. Menús de degustación personalizados con maridaje de sumiller." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Italiana&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <script defer src="./main.js"></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="marea-champagne-theme">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  
+  <div class="site-shell">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#" aria-label="Marea Gourmet Inicio">
+          <svg class="brand-logo" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="36" height="36" rx="18" fill="#faf8f4" stroke="#d4b26f" stroke-width="1.5" />
+            <!-- Concentric Circles representing plates -->
+            <circle cx="18" cy="18" r="10" stroke="#0f0f10" stroke-width="1" />
+            <circle cx="18" cy="18" r="6" stroke="#d4b26f" stroke-width="1" />
+          </svg>
+          <span class="brand-name">Marea<span>Gourmet</span></span>
+        </a>
+        
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú de navegación" id="menu-button">
+          <span class="hamburger-icon"></span>
+        </button>
+        
+        <nav class="nav-links" id="nav-menu" aria-label="Navegación principal">
+          <a href="#gastronomia">Gastronomía</a>
+          <a href="#menu-degustacion">Menú en Hover</a>
+          <a href="#organizador">Diseñador</a>
+          <a class="btn-primary-header" href="#contacto">Solicitar Presupuesto</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="contenido">
+      
+      <!-- Hero Section -->
+      <section class="hero-section" id="gastronomia">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="badge">Catering de Autor & Banquetes</span>
+            <h1 class="hero-title">La alta cocina nace de <em>pequeños detalles</em>.</h1>
+            <p class="hero-lead">Diseñamos banquetes exclusivos que combinan ingredientes marinos de pesca artesanal con técnicas de vanguardia culinaria, creando un recorrido sensorial irrepetible para tus invitados.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contacto">Agendar Asesoría Gastronómica</a>
+              <a class="btn btn-secondary" href="#organizador">Diseñar Menú Online</a>
+            </div>
+          </div>
+          
+          <div class="hero-visual">
+            <div class="circular-gourmet-plates">
+              <!-- Floating nested rings simulating plates -->
+              <svg class="gourmet-plates-svg" width="260" height="260" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Concentric interactive rings -->
+                <circle class="plate-ring ring-1" cx="100" cy="100" r="85" stroke="#d4b26f" stroke-width="0.75" stroke-dasharray="6 4" />
+                <circle class="plate-ring ring-2" cx="100" cy="100" r="65" stroke="#0f0f10" stroke-width="1.5" />
+                <circle class="plate-ring ring-3" cx="100" cy="100" r="45" stroke="#d4b26f" stroke-width="1" />
+                <circle cx="100" cy="100" r="10" fill="#0f0f10" />
+                <!-- A gold splash dot -->
+                <circle cx="68" cy="68" r="4" fill="#d4b26f" />
+                <circle cx="132" cy="132" r="4" fill="#d4b26f" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hover Menu Details Section (Split Columns) -->
+      <section class="menu-hover-section" id="menu-degustacion">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge">Carta del Chef</span>
+            <h2 class="section-title">Navega por nuestras creaciones icónicas</h2>
+          </div>
+          
+          <div class="menu-split-layout">
+            <div class="menu-list-col">
+              <article class="menu-list-item" data-course="vieira">
+                <span class="course-num">I/</span>
+                <div class="course-meta">
+                  <h3>Vieira confitada en mantequilla avellana</h3>
+                  <span>Entrante Frío</span>
+                </div>
+              </article>
+
+              <article class="menu-list-item" data-course="mero">
+                <span class="course-num">II/</span>
+                <div class="course-meta">
+                  <h3>Mero negro ahumado al sarmiento</h3>
+                  <span>Plato Principal</span>
+                </div>
+              </article>
+
+              <article class="menu-list-item" data-course="choco">
+                <span class="course-num">III/</span>
+                <div class="course-meta">
+                  <h3>Esfera de cacao amargo y cardamomo</h3>
+                  <span>Postre de Autor</span>
+                </div>
+              </article>
+            </div>
+            
+            <div class="menu-detail-card-col">
+              <div class="detail-card" id="hover-detail-card">
+                <div class="detail-card-header">
+                  <span class="detail-kicker" id="detail-kicker">Selecciona un plato de la lista</span>
+                  <h3 id="detail-title">Explora la Experiencia</h3>
+                </div>
+                <div class="detail-card-body">
+                  <p id="detail-desc">Desplaza el ratón sobre los platillos de la izquierda para desplegar la composición técnica, notas del sommelier y temperatura óptima de servicio.</p>
+                  <div class="detail-parameters" id="detail-params" style="display:none;">
+                    <div class="param-row"><span>Temperatura:</span> <strong id="detail-temp">-</strong></div>
+                    <div class="param-row"><span>Maridaje:</span> <strong id="detail-wine">-</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tasting Menu Planner (Invitación Letterpress) -->
+      <section class="planner-section" id="organizador">
+        <div class="container">
+          <div class="section-header-centered">
+            <span class="section-badge">Herramienta Interactiva</span>
+            <h2 class="section-title">Diseña la Minuta de tu Evento</h2>
+            <p class="section-lead">Elige un pase para cada uno de los tres tiempos y visualiza instantáneamente tu minuta y maridaje sugerido.</p>
+          </div>
+          
+          <div class="planner-dashboard-layout">
+            <tasting-menu-planner></tasting-menu-planner>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta-section" id="contacto">
+        <div class="container">
+          <div class="cta-card">
+            <span class="badge light">Reunión con el chef</span>
+            <h2>Permite que diseñemos una velada extraordinaria</h2>
+            <p>Agenda una consulta con nuestro director de eventos. Planificaremos la distribución logística de cocinas móviles, cronograma de servicio y el menú adaptado a alérgenos.</p>
+            <div class="cta-actions">
+              <a class="btn btn-white" href="mailto:hola@mareagourmet.test?subject=Solicitud%20Catering%20Exclusivo%20Blyp">Solicitar Presupuesto Personalizado</a>
+              <span class="cta-note">Servicio de banquetes disponible a nivel nacional para un mínimo de 40 invitados.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#">
+            <svg class="brand-logo" width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="18" fill="#faf8f4" stroke="#d4b26f" stroke-width="1.5" />
+            </svg>
+            <span class="brand-name">Marea<span>Gourmet</span></span>
+          </a>
+          <p class="brand-subtext">Catering exclusivo, banquetes nupciales y dirección gastronómica para eventos corporativos.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explorar</h4>
+          <a href="#gastronomia">Gastronomía</a>
+          <a href="#menu-degustacion">Menú en Hover</a>
+          <a href="#organizador">Diseñador</a>
+        </div>
+        <div class="footer-copy">
+          <p>© <span id="year"></span> Marea Gourmet. Todos los derechos reservados.</p>
+          <p class="designed-by">Desarrollado bajo el protocolo de precisión digital Blyp.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
